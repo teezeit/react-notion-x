@@ -6,6 +6,8 @@ node_modules
 # builds
 build
 dist
+!packages/react-notion-x/build
+!packages/react-notion-x/dist
 
 # misc
 .DS_Store
