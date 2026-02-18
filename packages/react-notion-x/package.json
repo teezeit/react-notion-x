@@ -55,7 +55,7 @@
     "test:typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@fisch0920/medium-zoom": "^0.3.0",
+    "@fisch0920/medium-zoom": "^1.0.7",
     "@matejmazur/react-katex": "^3.0.3",
     "katex": "^0.16.28",
     "notion-types": "^7.8.1",
